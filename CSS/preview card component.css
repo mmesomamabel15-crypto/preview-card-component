@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+
+:root {
+--Blue-500: hsl(215, 51%, 70%);
+--Cyan-400: hsl(178, 100%, 50%);
+
+--Blue-950: hsl(217, 54%, 11%);
+--Blue-900: hsl(216, 50%, 16%);
+--Blue-800: hsl(215, 32%, 27%);
+--White: hsl(0, 0%, 100%);
+}
+
+body { 
+    background-color: var(--Blue-900);
+}
+
+#main {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 100px 100px;
+
+}
+.card {
+    background-color: var(--Blue-800);
+    width: 30%;
+
+    /* border: 2px solid red; */
+    margin: 10px 100px;
+    border-radius: 15px;
+
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    
+}
+
+.card img {
+    border-radius: 20px;
+    width: 98%;
+    padding: 10px;
+}
+
+.card h3 {
+    /* border: 2px solid green; */
+    color: var(--White);
+    /* padding: 0 5px; */
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+.card p{
+   /* border: 2px solid orange; */
+   font-size: 20px;
+   line-height: 1.5;
+   color: var(--Blue-500);
+   margin-top: 16px;
+}
+
+.details {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    font-size: 13px;
+    margin-top: 15px;
+    gap: 40px;
+    border-bottom: 2px solid var(--Blue-500);
+    padding-bottom: 20px;
+    justify-content: space-between;
+     
+}
+
+.eth {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+     color: var(--Cyan-400);
+     /* border: 2px solid red; */
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.eth img {
+    width: 35px;
+    margin-right: 5px;
+
+}
+
+.time {
+    color: var(--Blue-500);
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    /* border: 2px solid green; */
+    font-size: 40px;
+    font-weight: 500;
+    
+}
+.time img {
+    width: 40px;
+}
+.time p {
+    font-size: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.creator {
+    /* border: 1px solid var(--Blue-500); */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: var(--Blue-500);
+    font-weight: 900;
+    padding-top: 5px;
+    
+}
+
+.creator p {
+    font-size: 15px;
+}
+
+.creator img {
+    width: 15%;
+    border: 1px solid white;
+    border-radius: 100%;
+}
+
+
+.creator span {
+    color: white;
+}
+
+.creator span :hover {
+    color: var(--Cyan-400);
+    cursor: pointer;
+}
+
+
+@media screen and (max-width: 480px) {
+    #main{
+        width: 100%;
+        margin: 0px 0px;
+
+    }
+
+    .card {
+        width: 100%;
+        margin: 0px 0px;
+    }
+
+    
+
+}
